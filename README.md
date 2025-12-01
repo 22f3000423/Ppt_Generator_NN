@@ -42,7 +42,7 @@ A lightweight web application that turns long‑form text or Markdown into a pol
 1. **Clone the repository**:
 
    ```bash
-   git clone https://github.com/Mohdshaadsonofvakeel/PPT_Generator.git
+   git clone https://github.com/22f3000423/Ppt_Generator_NN.git
    cd PPT_Generator
    ```
 
